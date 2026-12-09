@@ -1,0 +1,129 @@
+# Jarvis — Getting started (English)
+
+> **Info · Next update (roadmap)**
+> - Jarvis speaks English, French and Chinese. German, Spanish and Japanese are translated and come with the
+>   next version; this wiki is already available in those languages.
+> - A "Wiki" button in the launcher, to open this wiki in your language.
+
+Jarvis is a voice assistant for Dyson Sphere Program. You talk to it while you play, and it answers out loud:
+power, what is blocking your factory, a vein running out, the Dark Fog, the course to a planet, your fleet…
+
+- **Everything stays on your PC**: speech recognition is the one built into Windows, offline. No account, nothing to pay, nothing sent.
+- **It doesn't fly the mecha**: it sets the course and handles routes (it places the game's marker); you fly.
+- **It acts only on your order**, and for anything that changes your game it asks first ("Shall I pave?").
+- **No cheating**: it only tells you what your research shows you. When something is hidden, it tells you which research is missing.
+
+Pages of this wiki: **1 Getting started** · **2 Commands** · **3 Big orders** · **4 Versions**.
+
+## What you need
+
+- Dyson Sphere Program 0.10.35, Windows 10 or 11, a microphone (a headset is better).
+- **Windows speech recognition in your language**: Windows Settings > Time & language > Language & region >
+  your language > Options > Speech recognition. An English Windows usually has it already.
+
+## Install
+
+Two ways, your choice. The mod is the same; only the installation and the launcher differ.
+
+| | With r2modman (Thunderstore) | With GitHub |
+|---|---|---|
+| What you download | nothing by hand: r2modman does it | `Jarvis.Launcher.exe`, on its own |
+| Who installs | r2modman | the launcher: it downloads BepInEx and Jarvis, unpacks them and installs them in a profile |
+| Updates | r2modman | the launcher: "Check for updates", then "Update" |
+| Starting the game | "Start modded" in r2modman, or "Play" in the launcher | "Play" in the launcher, without r2modman |
+| Internet | r2modman only; its launcher never goes online | the launcher, only when you click |
+| Cortex (for an AI) | not on Thunderstore yet | "Jarvis + Cortex" option when installing |
+
+Either way, the first time, Windows may say "Windows protected your PC": "More info", then "Run anyway"
+(the programs are not signed). The voice starts and stops with the game.
+
+### With r2modman
+
+1. In r2modman (or the Thunderstore Mod Manager), choose Dyson Sphere Program and a profile.
+2. Search for **Jarvis Voice DSP** and install it (BepInEx comes with it).
+3. **Start modded**. Updates come through r2modman.
+
+> **Jarvis Cortex** (the second mod, to connect an AI to your game) is not on Thunderstore yet:
+> for now, it installs only with the GitHub launcher. Jarvis works perfectly well without it.
+
+### With GitHub
+
+1. Download **[Jarvis.Launcher.exe](https://github.com/Zikfreed-Mods/Jarvis-DSP/releases/latest/download/Jarvis.Launcher.exe)**
+   (releases page: [Releases](https://github.com/Zikfreed-Mods/Jarvis-DSP/releases)) and run it.
+2. **Install Jarvis**: choose the mod profile (a "Jarvis" profile is created if there is none), then "Jarvis only"
+   or "Jarvis + Cortex", and **Install**. With the game closed: the launcher closes for a few seconds to install, then comes back.
+3. **Play**. Later, the same button becomes **Update**.
+
+![The GitHub launcher](https://raw.githubusercontent.com/wiki/Zikfreed-Mods/Jarvis-DSP/images/launcher-github-en.png)
+
+![Installing](https://raw.githubusercontent.com/wiki/Zikfreed-Mods/Jarvis-DSP/images/installation-en.png)
+
+## Set up the voice
+
+The **Jarvis Launcher** (in the mod folder, or say "Jarvis, settings"). This is the r2modman one; the GitHub one
+also has the install and update button.
+
+![The Jarvis Launcher](https://raw.githubusercontent.com/wiki/Zikfreed-Mods/Jarvis-DSP/images/launcher-en.png)
+
+- **Language** of Jarvis: at the top (recognition and answers).
+- **Play**: starts the game with this profile without opening r2modman.
+- **Set up Jarvis (voice, microphone)**, **Settings** and **How to use**: see below.
+
+**Set up Jarvis**: its name, its voice, the radio effect, and a microphone test with a few sentences. Do it once:
+recognition gets used to your voice during this test. No sound is recorded.
+
+![Set up Jarvis](https://raw.githubusercontent.com/wiki/Zikfreed-Mods/Jarvis-DSP/images/configurer-en.png)
+
+**Settings**:
+- **Combat orders by voice**: uncheck it if you don't want it to touch the fleet.
+- **Open the launcher when the game starts** (unless you started it with "Play").
+- **Resume the last game at launch**: 10 s countdown on "Continue", cancelled by any key.
+- **Open the command manual at each launch.**
+- **I play with a headset**: you can answer "yes" or "no" without waiting for the beep.
+- **Desktop shortcut**, which can start the game directly (hold Shift: it opens the launcher).
+- **Check for updates when this window opens**: GitHub launcher only (it asks GitHub).
+
+![Settings](https://raw.githubusercontent.com/wiki/Zikfreed-Mods/Jarvis-DSP/images/parametres-en.png)
+
+## Talking to Jarvis
+
+- Say **"Jarvis"**, wait for the short beep, then your sentence: "Jarvis, power status". Speak normally, no need to shout.
+  You can also say it all at once: "Jarvis, power status".
+- **Keys** (bottom of the game's key settings): **talk** (hold to talk without saying "Jarvis"),
+  **on** and **off**. By default: mouse "back" button = talk, "forward" = off, then on.
+  When off, "talk" still works: it then listens only while you press it.
+- **Questions**: answer **"yes"** or **"no"**, without saying its name again. With a headset, check "I play with a headset"
+  in Settings: you can answer while it speaks.
+- **"Jarvis, stop"** silences it. **"Jarvis, pause"**: it only listens for "Jarvis, wake up"
+  (handy to talk to someone else).
+- **"Jarvis, open the manual"**: every command in your browser, with a search box.
+
+## Announcements
+
+Jarvis also speaks without being asked. Choose which ones in the game options, **Jarvis** tab
+(essential, important or all).
+- **Game alerts**: ground or space attack, incoming relay, planetary shield down, approaching seed,
+  building destroyed, vein or oil well depleted.
+- **Flight**: warp engaged and flight time, stops to recharge, arrival, danger on the route, mecha fuel.
+- **Combat**: enemy fleet on its way and time to contact, end of the attack, short report, losses, targets finished
+  ("What do we attack?"), fleet aboard.
+- **Seeds**: a seed leaving, in range, overshot, destroyed, and the warp cut-off beeps.
+- **Cleaning up**: planet cleared, system cleared, next target of the purge.
+- **Construction**: production up and running, paving finished or stopped.
+
+## Settings and files
+
+- **Game options, Jarvis tab**: volume, announcements, depleted veins, combat orders, a button to the voice window.
+- **Launcher**: voice and microphone (Set up Jarvis), Settings (see above).
+- Your files: `%APPDATA%\Jarvis DSP` (settings, logs, manual). No sound is ever recorded.
+  `08 Réglages.txt` there holds every setting, even those without a button (keep a log, recognition threshold…).
+
+## A problem?
+
+- **It doesn't understand**: redo the microphone test (Set up Jarvis), speak closer to the microphone, check that
+  Windows speech recognition is installed for the chosen language. A headset stops it from hearing itself.
+- **It doesn't answer at all**: was the game started with the profile that contains Jarvis?
+- **"Windows protected your PC"**: see Install, above.
+- **Report a bug**: open an issue on [GitHub](https://github.com/Zikfreed-Mods/Jarvis-DSP/issues) with
+  `JarvisVoix.log` and the log of the day (`Historique\<game>\Commandes <day>.txt`), both in `%APPDATA%\Jarvis DSP`.
+  Write in your own language, that's fine.
