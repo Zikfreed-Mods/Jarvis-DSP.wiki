@@ -31,7 +31,7 @@ and a click on a sentence shows the other ways to say it.
 ### Help
 
 - **Jarvis, open the manual** — Opens the manual of every command in your browser, with a search box. *Also: open the command manual · show me the commands*
-- **Jarvis, settings** — Opens the Jarvis Launcher: language, voice and microphone, settings. *Also: open the settings · voice setup*
+- **Jarvis, settings** — Opens the Jarvis Launcher: language, name and microphone, voices, your AI (Cortex), settings. *Also: open the settings · voice setup*
 - **Jarvis, what is the key for** *warp* — Reminds you of a game key. It reads the key set in your game. *Also: which key is for · remind me of the key for*
 
 ## Factory and planets
@@ -61,6 +61,8 @@ and a click on a sentence shows the other ways to say it.
 - **Jarvis, the ores** — The veins that will be empty first. *Also: which vein will be empty first*
 - **Jarvis, exploit the planet** — Exploits the planet you are on, as ghosts: geothermal, foundations to bring buried veins back up (1st "yes"), advanced mining machines, stations, power. 2nd "yes": the drones build; "no": everything is removed. Every step: page 3 Big orders. *Also: exploit this planet · mine the planet · mine this planet*
 - **Jarvis, automatic exploitation** — Exploits the planet without questions, as if you said "yes" twice: foundations, ghosts, then the drones build right away. *Also: auto exploitation · exploit the planet auto · exploit the planet automatically · mine the planet automatically*
+- **Jarvis, build a wind farm** — Like "exploit the planet", but the exchangers charge empty accumulators, and wind turbines cover the rest of the planet, as tightly as possible. For a windy planet. *Also: wind farm · make a wind farm*
+- **Jarvis, build a solar farm** — Like "exploit the planet", but the exchangers charge empty accumulators, and solar panels cover the rest of the planet, with one Tesla tower per miner. For a very sunny planet. *Also: solar farm · make a solar farm*
 - **Jarvis, pave the planet** — Foundations over the whole planet you are on, in the color and pattern selected in the mecha's foundation tool. Foundations of another color are repainted, for free. Says the cost, then waits for "yes". Foundations taken from the mecha. If there are not enough, does what it can: run it again later and it picks up where it stopped. Every step: page 3 Big orders. *Also: pave the whole planet · foundations everywhere*
 - **Jarvis, stop paving** — Stops the paving in progress. *Also: stop the paving*
 - **Jarvis, approve the construction** — Sends the drones to the waiting construction, after the 40 s of the "yes". *Also: build the construction*
@@ -83,7 +85,7 @@ and a click on a sentence shows the other ways to say it.
 
 - **Jarvis, route to** *Dyson 1* — Puts the game's marker on a planet or a star. You do the flying. Say the name as it is written in the game. A star where you have only one planet targets that planet. In flight, it announces the warp, the recharge stops and the arrival. *Also: route to planet · give me the route to · set course for · set a course to*
 - **Jarvis, route straight ahead** — Targets what is straight ahead. *Also: set course straight ahead*
-- **Jarvis, back to the last planet** — Course to the last planet you landed on. *Also: set course for the last planet · route to the last planet*
+- **Jarvis, back to the last planet** — Course to the last planet you landed on; if you are still on it, the one before. *Also: set course for the last planet · route to the last planet · back to the previous planet · set course for the previous planet*
 - **Jarvis, route to the main base** — Course to your main planet. *Also: set course for the main base · back to the main base*
 
 ### During the flight
@@ -153,3 +155,6 @@ and a click on a sentence shows the other ways to say it.
 - **Jarvis, start with the planets** — Purge, starting with the planets. *Also: purge starting with the planets*
 - **Jarvis, stop the purge** — Stops offering targets. *Also: end the purge*
 - **Jarvis, fill the holes** — Fills at once the holes left by razed bases on the planet you are on, after "yes". Costs foundations and soil from your inventory. The base then disappears from the game's Dark Fog list. *Also: fill the pits · plug the holes*
+
+---
+*Wiki updated on 2026-12-11*

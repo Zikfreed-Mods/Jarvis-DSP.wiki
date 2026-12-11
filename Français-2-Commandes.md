@@ -31,7 +31,7 @@ des thèmes à déplier, et un clic sur une phrase montre les autres façons de 
 ### Aide
 
 - **Jarvis, ouvre le manuel** — Ouvre le manuel de toutes les commandes dans ton navigateur, avec une recherche. *Aussi : ouvre le manuel des commandes · montre-moi les commandes*
-- **Jarvis, réglages** — Ouvre le Jarvis Launcher : langue, voix et micro, paramètres. *Aussi : ouvre les réglages · réglage de la voix*
+- **Jarvis, réglages** — Ouvre le Jarvis Launcher : langue, nom et micro, voix, ton IA (Cortex), paramètres. *Aussi : ouvre les réglages · réglage de la voix*
 - **Jarvis, quelle est la touche pour** *la distorsion* — Rappelle une touche du clavier. Il lit la touche réglée dans ton jeu. *Aussi : quelle touche pour · c'est quoi la touche pour · rappelle-moi la touche pour*
 
 ## Usine et planètes
@@ -61,6 +61,8 @@ des thèmes à déplier, et un clic sur une phrase montre les autres façons de 
 - **Jarvis, les minerais** — Filons qui seront vides en premier. *Aussi : quel filon sera vide en premier*
 - **Jarvis, exploite la planète** — Exploite la planète où tu es, en fantômes : géothermie, fondations pour faire ressortir les filons enterrés (1er « oui »), grandes foreuses, stations, courant. 2e « oui » : les drones construisent ; « non » : tout est retiré. Toutes les étapes : page 3 Grands ordres. *Aussi : exploite cette planète · mets la planète en exploitation*
 - **Jarvis, exploitation automatique** — Exploite la planète sans questions, comme si tu disais deux fois « oui » : fondations, fantômes, puis les drones construisent tout de suite. *Aussi : exploitation auto · exploite la planète auto · exploite la planète en automatique · exploite la planète en mode automatique*
+- **Jarvis, fais une ferme éolienne** — Comme « exploite la planète », mais les échangeurs chargent les accumulateurs vides, et des éoliennes couvrent tout le reste de la planète, au plus serré. Pour une planète venteuse. *Aussi : ferme à éoliennes · fais une ferme à éoliennes*
+- **Jarvis, fais une ferme solaire** — Comme « exploite la planète », mais les échangeurs chargent les accumulateurs vides, et des panneaux solaires couvrent tout le reste de la planète, avec une tour de Tesla par foreuse. Pour une planète très ensoleillée. *Aussi : ferme solaire · fais une ferme à panneaux solaires*
 - **Jarvis, bétonne la planète** — Fondations sur toute la planète où tu es, de la couleur et du motif choisis dans l'outil de fondations du mécha. Les fondations d'une autre couleur sont repeintes, gratuitement. Dit le coût, puis attend « oui ». Fondations prises dans le mécha. S'il en manque, fait ce qu'il peut : relance plus tard, il reprend la suite. Toutes les étapes : page 3 Grands ordres. *Aussi : bétonne toute la planète · mets des fondations partout*
 - **Jarvis, arrête le bétonnage** — Arrête le bétonnage en cours. *Aussi : stoppe le bétonnage*
 - **Jarvis, valide le chantier** — Lance les drones sur le chantier en attente, après les 40 s du « oui ». *Aussi : construis le chantier*
@@ -83,7 +85,7 @@ des thèmes à déplier, et un clic sur une phrase montre les autres façons de 
 
 - **Jarvis, itinéraire vers** *Dyson 1* — Pose le repère du jeu sur une planète ou une étoile. C'est toi qui pilotes. Dis le nom comme il est écrit dans le jeu. Une étoile où tu n'as qu'une planète vise cette planète. En vol, il annonce la distorsion, les arrêts pour recharger et l'arrivée. *Aussi : itinéraire vers la planète · mets-moi l'itinéraire vers · mets-moi l'itinéraire vers la planète · itinéraire vers la*
 - **Jarvis, itinéraire droit devant** — Vise ce qui est droit devant toi. *Aussi : mets-moi un itinéraire droit devant moi · cap droit devant*
-- **Jarvis, retour à la dernière planète** — Cap sur la dernière planète où tu étais posé. *Aussi : cap sur la dernière planète · itinéraire vers la dernière planète*
+- **Jarvis, retour à la dernière planète** — Cap sur la dernière planète où tu étais posé ; si tu y es encore, celle d'avant. *Aussi : cap sur la dernière planète · cap vers la dernière planète · mets le cap sur la dernière planète · itinéraire vers la dernière planète*
 - **Jarvis, itinéraire vers la base principale** — Cap sur ta planète principale. *Aussi : cap sur la base principale · retour à la base principale*
 
 ### Pendant le vol
@@ -153,3 +155,6 @@ des thèmes à déplier, et un clic sur une phrase montre les autres façons de 
 - **Jarvis, commence par les planètes** — Purge, en commençant par les planètes. *Aussi : purge en commençant par les planètes*
 - **Jarvis, arrête la purge** — Arrête de proposer les cibles. *Aussi : fin de la purge*
 - **Jarvis, rebouche les trous** — Comble d'un coup les trous des bases rasées de la planète où tu es, après « oui ». Coûte des fondations et du sable de ton inventaire. La base disparaît alors de la liste de la Nuée du jeu. *Aussi : bouche les trous · remplis les trous*
+
+---
+*Wiki mis à jour le 2026-12-11*

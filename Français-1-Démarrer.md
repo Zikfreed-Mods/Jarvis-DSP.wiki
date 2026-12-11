@@ -1,9 +1,8 @@
 # Jarvis — Démarrer (Français)
 
 > **Info · Prochaine mise à jour (roadmap)**
-> - Jarvis parle français, anglais et chinois. L'allemand, l'espagnol et le japonais sont traduits et arrivent avec la
->   prochaine version ; ce wiki existe déjà dans ces langues.
 > - Un bouton « Wiki » dans le launcher, pour ouvrir ce wiki dans ta langue.
+> - Des voix plus naturelles pour Jarvis et Cortex, hors ligne, et le choix de l'effet de la voix de Jarvis (aucun, radio, robot).
 
 Jarvis est un assistant vocal pour Dyson Sphere Program. Tu lui parles pendant la partie, il répond à voix haute :
 l'énergie, ce qui bloque l'usine, un filon qui s'épuise, la Nuée des ombres, le cap vers une planète, la flotte…
@@ -67,17 +66,28 @@ a en plus le bouton d'installation et de mise à jour.
 
 - **Langue** de Jarvis : en haut (reconnaissance et réponses).
 - **Jouer** : lance le jeu avec ce profil sans ouvrir r2modman.
-- **Configurer Jarvis (voix, micro)**, **Paramètres** et **Mode d'emploi** : voir ci-dessous.
+- **Configurer Jarvis (nom, micro)**, **Paramètres** et **Mode d'emploi** : voir ci-dessous.
+- **Configurer Cortex (ton IA)**, en orange : brancher sur la partie l'IA que tu utilises déjà, en lui collant une phrase (facultatif, voir ci-dessous).
+- **Configurer les voix**, en violet : la voix de Jarvis et celle de Cortex (voir ci-dessous).
+- **Mode d'emploi** : en 8 langues (la langue se choisit en haut à droite), deux onglets, Jarvis et Cortex (installer, brancher ton IA, utiliser), avec les liens vers r2modman et la page des versions.
 
-**Configurer Jarvis** : son nom, sa voix, l'effet radio, et un essai du micro avec quelques phrases. À faire une fois :
+**Configurer Jarvis** : son nom et un essai du micro avec quelques phrases. À faire une fois :
 la reconnaissance s'habitue à ta voix pendant cet essai. Rien n'est enregistré.
 
 ![Configurer Jarvis](https://raw.githubusercontent.com/wiki/Zikfreed-Mods/Jarvis-DSP/images/configurer-fr.png)
 
+**Configurer Cortex** (avec Jarvis Cortex, installé par le launcher de GitHub) : jeu lancé, clique sur **Copier la phrase de branchement**, colle-la dans l'IA que tu utilises déjà (l'application Claude, VS Code, ChatGPT Codex…) et envoie-la ; si elle demande la permission de lire le jeu (127.0.0.1:8770), réponds oui, sans redemander. Le jeu dit « Cortex en ligne » et la fenêtre affiche « Cortex branché ». Pas encore d'IA sur ce PC ? Choisis-en une en bas (Claude Code, ChatGPT Codex, Qwen Code ou « Autre IA… ») et clique sur **Installer et connecter** : elle s'ouvre dans le dossier `Documents\Dyson Sphere Program\Jarvis IA` avec « Bonjour » (sinon, sa page d'installation). Écrans de Claude Code, en anglais : « 1. Yes, I trust this folder », puis, pour te connecter, « 1. Claude account with subscription » (pas la Console, facturée à l'usage). Rien ne part vers l'IA au lancement du jeu : elle ne travaille que quand tu lui parles. Un chat dans le navigateur (claude.ai, chatgpt.com) ne peut pas joindre le jeu.
+
+![Configurer Cortex](https://raw.githubusercontent.com/wiki/Zikfreed-Mods/Jarvis-DSP/images/cortex-fr.png)
+
+**Configurer les voix** : la voix de Jarvis (avec ou sans effet radio) et celle de Cortex, au même endroit, chacune avec « Écouter ». Jamais la même voix pour les deux : si Jarvis prend celle de Cortex, Cortex repasse en « Automatique ». « + Voix » ouvre la page de Windows pour en installer d'autres (Windows n'en a que 2 ou 3 par langue).
+
+![Configurer les voix](https://raw.githubusercontent.com/wiki/Zikfreed-Mods/Jarvis-DSP/images/voix-fr.png)
+
 **Paramètres** :
 - **Ordres de combat à la voix** : à décocher si tu ne veux pas qu'il touche à la flotte.
 - **Ouvrir le launcher quand le jeu démarre** (sauf si tu l'as lancé avec « Jouer »).
-- **Reprendre la dernière partie au lancement** : compte à rebours de 10 s sur « Continuer », annulé par une touche.
+- **Reprendre la dernière partie au lancement** : compte à rebours de 10 s sur « Continuer », annulé par une touche. Il charge la dernière partie que tu as chargée ou sauvegardée (le bouton « Continuer » du jeu aussi).
 - **Ouvrir le manuel des commandes à chaque lancement.**
 - **Je joue avec un casque** : tu peux répondre « oui » ou « non » sans attendre le bip.
 - **Raccourci sur le bureau**, qui peut lancer directement le jeu (touche Maj enfoncée : il ouvre le launcher).
@@ -110,11 +120,14 @@ Jarvis parle aussi sans qu'on lui demande. Tu choisis lesquelles dans les option
 - **Graines** : départ d'une graine, à portée, dépassée, détruite, et les bips de coupure de la distorsion.
 - **Nettoyage** : planète nettoyée, système nettoyé, cible suivante de la purge.
 - **Chantiers** : mise en production terminée, bétonnage fini ou arrêté.
+- **Espace** : message cosmique détecté, puis trouvé.
 
 ## Réglages et fichiers
 
 - **Options du jeu, onglet Jarvis** : volume, annonces, filons épuisés, ordres de combat, bouton vers la fenêtre de la voix.
-- **Launcher** : voix et micro (Configurer), Paramètres (voir plus haut).
+- **Quand Jarvis est à l'arrêt** (options du jeu, onglet Jarvis) : se taire (plus aucune annonce) et/ou écouter quand même la touche « parler ». Il reste à l'arrêt d'un lancement à l'autre.
+- **Roue des alertes** : clic droit sur un objet pour cacher ses icônes « objet manquant » et ses objets tombés au sol ; un second clic droit les remet.
+- **Launcher** : nom et micro (Configurer Jarvis), voix (Configurer les voix), ton IA (Configurer Cortex), Paramètres (voir plus haut).
 - Tes fichiers : `%APPDATA%\Jarvis DSP` (réglages, journaux, manuel). Rien n'est enregistré en son.
   `08 Réglages.txt` y contient tous les réglages, même ceux sans bouton (garder un journal, seuil de reconnaissance…).
 
@@ -127,3 +140,6 @@ Jarvis parle aussi sans qu'on lui demande. Tu choisis lesquelles dans les option
 - **Signaler un bug** : ouvre un ticket sur [GitHub](https://github.com/Zikfreed-Mods/Jarvis-DSP/issues) avec
   `JarvisVoix.log` et le journal du jour (`Historique\<partie>\Commandes <jour>.txt`), tous deux dans `%APPDATA%\Jarvis DSP`.
   Écris dans ta langue, ça ira.
+
+---
+*Wiki mis à jour le 2026-12-11*

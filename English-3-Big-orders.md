@@ -14,6 +14,7 @@ It doesn't fly the mecha: it sets the course and handles routes; you fly.
 - If foundations run out, or you leave the planet, it stops: say the sentence again later and it carries on.
 - To change the color: change it in the tool and start again.
 - "Jarvis, stop paving" stops it.
+- **Water and pumps**: if there is at least one water pump on the planet, it leaves a lake around the pumps, bigger or smaller depending on how many there are. Adjust it by hand if needed. With no water pump, it assumes you don't need the water: the planet is paved 100%.
 
 ## Exploit the planet (work in progress)
 
@@ -34,6 +35,23 @@ The steps:
 - Only its ghosts are touched, never yours.
 - You need the items in the mecha: miners, stations, towers, foundations.
 - "Jarvis, automatic exploitation" does it all without questions, like two "yes".
+- On a lava planet: geothermal plants on the lava first, never foundations on lava.
+
+## Wind and solar farms
+
+"Jarvis, build a wind farm" or "Jarvis, build a solar farm": for a planet that is mostly there to make power.
+- Same steps and same **"yes"** as "exploit the planet", but the exchangers there charge empty accumulators.
+- Wind: wind turbines cover the rest of the planet, as tightly as possible. For a windy planet.
+- Solar: solar panels cover the rest of the planet, with one Tesla tower per miner. For a very sunny planet.
+- You need the buildings in the mecha.
+
+## Raze the planet (Cortex)
+
+With **Jarvis Cortex**, ask your AI to raze the planet you are on. It needs **two "yes" from you** ("Jarvis, yes"): a question, then "Sure?".
+- It always keeps the logistics stations, the starting pod (some multiplayer modes and Steam achievements need it; to remove it, dismantle it yourself) and full storages and tanks.
+- Buildings go to your inventory. What does not fit goes into storage columns and tanks (for fluids) placed next to you. It stops when there is no room left: nothing falls on the ground.
+- **To leave** ("raze to evacuate"): then the resources (never the buildings) go into "Temporary" interstellar stations placed next to you, the ones your stations demand first. Your vessels come to empty them. Keep interstellar stations in your inventory.
+- Handy to rebuild a planet from scratch. There is no undo: save first.
 
 ## Purge the system
 
@@ -65,3 +83,6 @@ Combat orders can be turned off in the launcher Settings, if you prefer to comma
 "Jarvis, seed report": the seeds on their way, from where, to where, and when they arrive.
 "Jarvis, set course for the seed" sets the marker to intercept it. In warp: three short beeps, then a long beep;
 cut on the long beep. "Seed in range. Fire!": any mecha weapon will do, or "Jarvis, attack the seed".
+
+---
+*Wiki updated on 2026-12-11*

@@ -14,6 +14,7 @@ Il ne pilote pas le mécha : il met le cap et gère les itinéraires, c'est toi 
 - S'il manque des fondations, ou si tu quittes la planète, il s'arrête : redis la phrase plus tard, il reprend la suite.
 - Pour changer de couleur : change-la dans l'outil et relance.
 - « Jarvis, arrête le bétonnage » pour l'arrêter.
+- **Eau et pompes** : s'il y a au moins une pompe à eau sur la planète, il laisse un lac autour des pompes, plus ou moins grand selon leur nombre. À toi de l'ajuster à la main si besoin. Sans pompe à eau, il considère que l'eau ne te sert pas : la planète est bétonnée à 100 %.
 
 ## Exploiter la planète (en chantier)
 
@@ -34,6 +35,23 @@ Les étapes :
 - Seuls ses fantômes sont touchés, jamais les tiens.
 - Il te faut les objets dans le mécha : foreuses, stations, tours, fondations.
 - « Jarvis, exploitation automatique » fait tout sans questions, comme deux « oui ».
+- Sur une planète de lave : les centrales géothermiques sur la lave d'abord, jamais de fondations sur la lave.
+
+## Fermes éolienne et solaire
+
+« Jarvis, fais une ferme éolienne » ou « Jarvis, fais une ferme solaire » : pour une planète qui sert surtout à produire du courant.
+- Mêmes étapes et mêmes **« oui »** que « exploite la planète », mais les échangeurs y chargent des accumulateurs vides.
+- Éolienne : des éoliennes couvrent tout le reste de la planète, au plus serré. Pour une planète venteuse.
+- Solaire : des panneaux solaires couvrent tout le reste de la planète, avec une tour de Tesla par foreuse. Pour une planète très ensoleillée.
+- Il te faut les bâtiments dans le mécha.
+
+## Raser la planète (Cortex)
+
+Avec **Jarvis Cortex**, demande à ton IA de raser la planète où tu es. Il faut **deux « oui » de ta part** (« Jarvis, oui ») : une question, puis « Sûr ? ».
+- Il garde toujours les stations logistiques, le pod de départ (des modes multijoueurs et des succès Steam en dépendent ; pour l'enlever, démonte-le toi-même) et les entrepôts et réservoirs pleins.
+- Les bâtiments vont dans ton inventaire. Ce qui ne rentre pas va dans des colonnes d'entrepôts et des réservoirs (pour les fluides) posés à côté de toi. Il s'arrête quand il n'y a plus de place : rien ne tombe au sol.
+- **Pour partir** (« rase pour évacuer ») : ensuite, les ressources (jamais les bâtiments) partent dans des stations interstellaires « Temporaire » posées à côté de toi, d'abord celles que tes stations demandent. Tes vaisseaux viennent les vider. Garde des stations interstellaires dans ton inventaire.
+- Pratique pour refaire une planète de zéro. Pas de retour en arrière : sauvegarde avant.
 
 ## Purge du système
 
@@ -65,3 +83,6 @@ Les ordres de combat se coupent dans les Paramètres du launcher, si tu préfèr
 « Jarvis, rapport sur les graines » : les graines en route, d'où, vers où, et quand elles arrivent.
 « Jarvis, cap sur la graine » pose le repère pour l'intercepter. En distorsion : trois bips courts, puis un bip long ;
 coupe sur le bip long. « Graine à portée. Feu ! » : n'importe quelle arme du mécha suffit, ou « Jarvis, attaque la graine ».
+
+---
+*Wiki mis à jour le 2026-12-11*
