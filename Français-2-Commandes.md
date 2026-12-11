@@ -157,4 +157,4 @@ des thèmes à déplier, et un clic sur une phrase montre les autres façons de 
 - **Jarvis, rebouche les trous** — Comble d'un coup les trous des bases rasées de la planète où tu es, après « oui ». Coûte des fondations et du sable de ton inventaire. La base disparaît alors de la liste de la Nuée du jeu. *Aussi : bouche les trous · remplis les trous*
 
 ---
-*Wiki mis à jour le 2026-12-11*
+*Wiki mis à jour le 2026-12-12*

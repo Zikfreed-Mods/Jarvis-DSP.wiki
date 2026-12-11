@@ -143,4 +143,4 @@ Jarvis también habla sin que se lo pidas. Elige cuáles en las opciones del jue
   Escribe en español, no hay problema.
 
 ---
-*Wiki actualizada el 2026-12-11*
+*Wiki actualizada el 2026-12-12*

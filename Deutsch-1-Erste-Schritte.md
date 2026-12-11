@@ -143,4 +143,4 @@ Jarvis spricht auch ungefragt. Welche, wählst du in den Spieloptionen, Reiter *
   Schreib ruhig auf Deutsch.
 
 ---
-*Wiki aktualisiert am 2026-12-11*
+*Wiki aktualisiert am 2026-12-12*

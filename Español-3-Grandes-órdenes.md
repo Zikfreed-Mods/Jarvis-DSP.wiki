@@ -84,4 +84,4 @@ Las órdenes de combate se desactivan en los Ajustes del launcher, si prefieres 
 corta con el largo. «Semilla a tiro. ¡Fuego!»: cualquier arma del mecha basta, o **«Jarvis, ataca la semilla»**.
 
 ---
-*Wiki actualizada el 2026-12-11*
+*Wiki actualizada el 2026-12-12*

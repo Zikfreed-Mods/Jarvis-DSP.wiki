@@ -85,4 +85,4 @@ Les ordres de combat se coupent dans les Paramètres du launcher, si tu préfèr
 coupe sur le bip long. « Graine à portée. Feu ! » : n'importe quelle arme du mécha suffit, ou « Jarvis, attaque la graine ».
 
 ---
-*Wiki mis à jour le 2026-12-11*
+*Wiki mis à jour le 2026-12-12*

@@ -85,4 +85,4 @@ Combat orders can be turned off in the launcher Settings, if you prefer to comma
 cut on the long beep. "Seed in range. Fire!": any mecha weapon will do, or "Jarvis, attack the seed".
 
 ---
-*Wiki updated on 2026-12-11*
+*Wiki updated on 2026-12-12*

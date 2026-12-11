@@ -84,4 +84,4 @@ Kampfbefehle lassen sich in den Einstellungen des Launchers ausschalten, wenn du
 beim langen abschalten. „Seed in Reichweite. Feuer!“: Jede Waffe des Mechs reicht, oder **„Jarvis, greif den Seed an“**.
 
 ---
-*Wiki aktualisiert am 2026-12-11*
+*Wiki aktualisiert am 2026-12-12*

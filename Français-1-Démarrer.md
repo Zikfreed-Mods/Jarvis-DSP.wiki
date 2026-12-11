@@ -142,4 +142,4 @@ Jarvis parle aussi sans qu'on lui demande. Tu choisis lesquelles dans les option
   Écris dans ta langue, ça ira.
 
 ---
-*Wiki mis à jour le 2026-12-11*
+*Wiki mis à jour le 2026-12-12*

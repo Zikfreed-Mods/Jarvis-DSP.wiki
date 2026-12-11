@@ -157,4 +157,4 @@ y un clic en una frase muestra las otras formas de decirla.
 - **Jarvis, rellena los agujeros** — Rellena de golpe los agujeros de las bases arrasadas en el planeta donde estás, tras un «sí». Cuesta cimientos y tierra de tu inventario. La base desaparece entonces de la lista de la Niebla Oscura del juego. *También: rellena los hoyos · tapa los agujeros*
 
 ---
-*Wiki actualizada el 2026-12-11*
+*Wiki actualizada el 2026-12-12*

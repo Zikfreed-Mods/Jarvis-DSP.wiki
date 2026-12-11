@@ -142,4 +142,4 @@ Jarvis also speaks without being asked. Choose which ones in the game options, *
   Write in your own language, that's fine.
 
 ---
-*Wiki updated on 2026-12-11*
+*Wiki updated on 2026-12-12*

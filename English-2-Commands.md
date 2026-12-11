@@ -157,4 +157,4 @@ and a click on a sentence shows the other ways to say it.
 - **Jarvis, fill the holes** — Fills at once the holes left by razed bases on the planet you are on, after "yes". Costs foundations and soil from your inventory. The base then disappears from the game's Dark Fog list. *Also: fill the pits · plug the holes*
 
 ---
-*Wiki updated on 2026-12-11*
+*Wiki updated on 2026-12-12*

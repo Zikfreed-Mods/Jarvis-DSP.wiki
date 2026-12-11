@@ -157,4 +157,4 @@ und ein Klick auf einen Satz zeigt die anderen Formulierungen.
 - **Jarvis, füll die Löcher** — Füllt nach „ja“ sofort die Löcher der zerstörten Basen auf dem Planeten, auf dem du bist. Kostet Fundamente und Erde aus deinem Inventar. Die Basis verschwindet dann aus der Dunkelnebel-Liste des Spiels. *Auch: füll die Gruben · stopf die Löcher*
 
 ---
-*Wiki aktualisiert am 2026-12-11*
+*Wiki aktualisiert am 2026-12-12*
